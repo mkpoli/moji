@@ -115,6 +115,8 @@ function head(locale: (typeof LOCALES)[number], t: Catalogue, robots = ''): stri
   return `<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="msvalidate.01" content="6ED689E3D415B67CD56814C8F1ACF15D">
+<meta name="yandex-verification" content="01f0e7edd9dc4b88">
 <meta name="color-scheme" content="light dark">
 ${robots}<title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
