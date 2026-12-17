@@ -9,6 +9,10 @@ import zhHans from '../messages/zh-Hans.json' with { type: 'json' }
 import zhHant from '../messages/zh-Hant.json' with { type: 'json' }
 
 export const ORIGIN = 'https://moji.mkpo.li'
+export const COMMUNITY_NAME = '集字淵藪｜Glyphotheca'
+const CONTACT_LOCALES = new Set(['en', 'ja', 'zh-Hans', 'zh-Hant', 'ko', 'vi'])
+export const contactPage = (locale: string) =>
+  `https://glyphatlas.org/${CONTACT_LOCALES.has(locale) ? locale : 'en'}/contact`
 
 export const LOCALES = [
   { key: 'en', short: 'EN', name: 'English', path: '/' },
@@ -238,7 +242,7 @@ ${CHAPTERS.map((c) => chapter(c, t)).join('\n')}
 <h2>${esc(t['site.colophon']!)}</h2>
 <p>${esc(t['site.fonts']!)} ${esc(fonts)}</p>
 <p>${esc(t['site.shots']!)}</p>
-<p class="links"><a href="https://mkpo.li/">mkpoli</a> · <a href="https://github.com/mkpoli/moji">${esc(t['site.source']!)}</a> · <a href="https://ko-fi.com/mkpoli">Ko-fi</a></p>
+<p class="links"><a href="https://mkpo.li/">mkpoli</a> · <a href="${contactPage(key)}" rel="noopener">${COMMUNITY_NAME}</a> · <a href="https://github.com/mkpoli/moji">${esc(t['site.source']!)}</a> · <a href="https://ko-fi.com/mkpoli">Ko-fi</a></p>
 </footer>
 </main>
 ${footScript}

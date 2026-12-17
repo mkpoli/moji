@@ -1,7 +1,18 @@
 import { describe, expect, test } from 'bun:test'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { CATALOGUES, CHAPTERS, LOCALES, ORIGIN, RELATED, renderPage, renderRobots, renderSitemap } from '../src/page'
+import {
+  CATALOGUES,
+  CHAPTERS,
+  COMMUNITY_NAME,
+  LOCALES,
+  ORIGIN,
+  RELATED,
+  contactPage,
+  renderPage,
+  renderRobots,
+  renderSitemap,
+} from '../src/page'
 
 const root = join(import.meta.dirname, '..')
 const works = [...CHAPTERS.flatMap((c) => c.works), ...RELATED]
@@ -51,10 +62,18 @@ describe('pages', () => {
     test(`${key} links every public work and leaves no placeholder`, () => {
       const html = renderPage(key)
       expect(html).toContain(`<html lang="${key}">`)
+      expect(html).toContain(`<a href="${contactPage(key)}" rel="noopener">${COMMUNITY_NAME}</a>`)
       for (const w of works) expect(html).toContain(`href="${w.href}"`)
       expect(html).not.toContain('{name}')
     })
   }
+
+  test('contactPage maps supported locales and falls back to en', () => {
+    for (const locale of ['en', 'ja', 'zh-Hans', 'zh-Hant', 'ko', 'vi']) {
+      expect(contactPage(locale)).toBe(`https://glyphatlas.org/${locale}/contact`)
+    }
+    expect(contactPage('ru')).toBe('https://glyphatlas.org/en/contact')
+  })
 })
 
 describe('sitemap and robots', () => {
