@@ -242,7 +242,7 @@ ${CHAPTERS.map((c) => chapter(c, t)).join('\n')}
 <h2>${esc(t['site.colophon']!)}</h2>
 <p>${esc(t['site.fonts']!)} ${esc(fonts)}</p>
 <p>${esc(t['site.shots']!)}</p>
-<p class="links"><a href="https://mkpo.li/">mkpoli</a> · <a href="${contactPage(key)}" rel="noopener">${COMMUNITY_NAME}</a> · <a href="https://github.com/mkpoli/moji">${esc(t['site.source']!)}</a> · <a href="https://ko-fi.com/mkpoli">Ko-fi</a></p>
+<p class="links"><a href="https://mkpo.li/">mkpoli</a> · <a href="${contactPage(key)}" rel="noopener">${COMMUNITY_NAME}</a> · <a href="#feedback" data-feedback-open data-feedback-label>Feedback</a> · <a href="https://github.com/mkpoli/moji">${esc(t['site.source']!)}</a> · <a href="https://ko-fi.com/mkpoli">Ko-fi</a></p>
 </footer>
 </main>
 ${footScript}
