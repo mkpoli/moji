@@ -48,5 +48,14 @@
   "work.writing-fails": "書字方向、配置、翻訳によって意図しない読み方が生まれた例を集めたギャラリー。",
   "work.kanbun-req": "W3Cの『日本語組版処理の要件』にならってまとめた、訓点付き漢文の組版要件。",
   "work.hundouk": "漢文訓読を組版するTypstパッケージ。",
-  "chapter.across": "文字体系を越えて"
+  "chapter.across": "文字体系を越えて",
+  "work.unencoded-db": "Unicode未収録字・希少字・異体字を出典と証拠画像つきで記録するコミュニティウィキ。",
+  "work.han-decompose": "フォントのグリフ輪郭をスタイル・位置ごとの部品に切り出し、han-composeに供給するツール。",
+  "work.han2ids": "字形画像からIDS（Ideographic Description Sequence）を直接推定するモデルとツール。",
+  "work.han-variants": "漢字の異体字テーブルと規格横断の字種マッピング。",
+  "work.han-simplified": "簡体字と繁体字の対応関係と変換ルールをまとめたデータ・ツール。",
+  "work.glyph-cutter": "古典籍の紙面画像から1文字ごとの切り抜き矩形を検出するツール。",
+  "work.glyph-style": "漢字文化圏の古典籍切り抜き画像から書体・様式を分類するツール。",
+  "work.honkoku-ocr-py": "「みんなで翻刻」の古典籍資料向けPython OCRパイプライン。",
+  "work.ainu-glossary": "方言情報や表記変換を備えたアイヌ語辞書。"
 }

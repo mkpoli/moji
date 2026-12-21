@@ -48,5 +48,14 @@
   "work.writing-fails": "汇集因书写方向、排版或翻译而产生意外读法的实例。",
   "work.kanbun-req": "参照W3C《日文排版需求》编写的带训点汉文排版需求。",
   "work.hundouk": "用于汉文训读排版的Typst包。",
-  "chapter.across": "跨越文字体系"
+  "chapter.across": "跨越文字体系",
+  "work.unencoded-db": "记录Unicode未收录字、罕见字与异体字的社区维基，附文献出处与证据图。",
+  "work.han-decompose": "按字体风格与构件位置切割字形轮廓，供han-compose组字使用。",
+  "work.han2ids": "直接从字形图像推断表意文字描述序列（IDS）的模型与工具。",
+  "work.han-variants": "汉字异体字对照表与跨标准字种映射数据。",
+  "work.han-simplified": "简体与繁体汉字字形对应与规则数据集。",
+  "work.glyph-cutter": "从古籍版面图像检测并裁切单字框的工具。",
+  "work.glyph-style": "识别汉字文化圈古籍切字图像书风与字体风格的工具。",
+  "work.honkoku-ocr-py": "面向“みんなで翻刻”古籍文献的Python OCR流程。",
+  "work.ainu-glossary": "支持方言注记与表记转换的阿伊努语词汇查询站。"
 }
