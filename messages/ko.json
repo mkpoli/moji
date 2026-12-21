@@ -48,5 +48,14 @@
   "work.writing-fails": "쓰기 방향, 배치, 번역 때문에 의도치 않은 뜻으로 읽히는 사례를 모았습니다.",
   "work.kanbun-req": "W3C의 일본어 조판 요구사항을 본떠 작성한, 훈독 부호가 붙은 한문을 조판하기 위한 요구사항입니다.",
   "work.hundouk": "한문 훈독을 조판하는 Typst 패키지입니다.",
-  "chapter.across": "문자 체계를 넘나들며"
+  "chapter.across": "문자 체계를 넘나들며",
+  "work.unencoded-db": "유니코드 미수록자, 희귀자, 이체자를 출처와 증거 이미지와 함께 기록하는 커뮤니티 위키.",
+  "work.han-decompose": "글꼴 윤곽선을 스타일과 위치별 부품으로 분할해 han-compose에 공급하는 도구.",
+  "work.han2ids": "자형 이미지에서 IDS(Ideographic Description Sequence)를 직접 추정하는 모델과 도구.",
+  "work.han-variants": "한자 이체자 대조표와 표준 간 자종 매핑 데이터.",
+  "work.han-simplified": "간체자와 번체자 대응 관계 및 규칙 데이터.",
+  "work.glyph-cutter": "고문헌 지면 이미지에서 개별 글자 영역을 검출하고 잘라내는 도구.",
+  "work.glyph-style": "한자문화권 고문헌 글자 이미지의 서체와 양식을 분류하는 도구.",
+  "work.honkoku-ocr-py": "‘민나데 혼코쿠’ 고문헌 자료를 위한 Python OCR 파이프라인.",
+  "work.ainu-glossary": "방언 정보와 표기 변환을 지원하는 아이누어 사전."
 }

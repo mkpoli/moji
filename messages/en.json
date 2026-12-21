@@ -48,5 +48,14 @@
   "work.writing-fails": "A gallery of accidental readings caused by writing direction, layout or translation.",
   "work.kanbun-req": "Requirements for laying out annotated kanbun text, written after the W3C's Japanese layout requirements.",
   "work.hundouk": "A Typst package that renders kanbun kundoku.",
-  "chapter.across": "Across scripts"
+  "chapter.across": "Across scripts",
+  "work.unencoded-db": "A community wiki of unencoded, rare, and variant characters with source citations and evidence for Unicode proposals.",
+  "work.han-decompose": "Cuts font glyph outlines into reusable structural components by style and position to feed han-compose.",
+  "work.han2ids": "Predicts ideographic description sequences (IDS) directly from glyph images.",
+  "work.han-variants": "Unified Han variant tables and cross-standard grapheme mappings.",
+  "work.han-simplified": "Structured mappings and rules for simplified and traditional Han character forms.",
+  "work.glyph-cutter": "Detects and crops individual character boxes from pre-modern woodblock and manuscript book pages.",
+  "work.glyph-style": "Classifies calligraphic and typographic styles across historical Sinosphere character crops.",
+  "work.honkoku-ocr-py": "Python OCR pipeline for pre-modern Japanese documents transcribed on Minna de Honkoku.",
+  "work.ainu-glossary": "A searchable Ainu glossary with dialect notes and script conversions."
 }
