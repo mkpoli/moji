@@ -246,6 +246,7 @@ ${CHAPTERS.map((c) => chapter(c, t)).join('\n')}
 </footer>
 </main>
 ${footScript}
+<script src="https://glyphatlas.org/feedback-widget.js" data-site="moji" defer></script>
 </body>
 </html>
 `
@@ -261,6 +262,7 @@ ${head(locale, t, '<meta name="robots" content="noindex">\n')}
 ${bar(locale, t)}
 <main id="main"><div class="masthead"><h1>404</h1><p class="lede">${esc(t['site.notFound']!)}</p></div></main>
 ${footScript}
+<script src="https://glyphatlas.org/feedback-widget.js" data-site="moji" defer></script>
 </body>
 </html>
 `
