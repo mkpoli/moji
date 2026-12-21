@@ -242,10 +242,11 @@ ${CHAPTERS.map((c) => chapter(c, t)).join('\n')}
 <h2>${esc(t['site.colophon']!)}</h2>
 <p>${esc(t['site.fonts']!)} ${esc(fonts)}</p>
 <p>${esc(t['site.shots']!)}</p>
-<p class="links"><a href="https://mkpo.li/">mkpoli</a> · <a href="${contactPage(key)}" rel="noopener">${COMMUNITY_NAME}</a> · <a href="https://github.com/mkpoli/moji">${esc(t['site.source']!)}</a> · <a href="https://ko-fi.com/mkpoli">Ko-fi</a></p>
+<p class="links"><a href="https://mkpo.li/">mkpoli</a> · <a href="${contactPage(key)}" rel="noopener">${COMMUNITY_NAME}</a> · <a href="#feedback" data-feedback-open data-feedback-label>Feedback</a> · <a href="https://github.com/mkpoli/moji">${esc(t['site.source']!)}</a> · <a href="https://ko-fi.com/mkpoli">Ko-fi</a></p>
 </footer>
 </main>
 ${footScript}
+<script src="https://glyphatlas.org/feedback-widget.js" data-site="moji" defer></script>
 </body>
 </html>
 `
@@ -261,6 +262,7 @@ ${head(locale, t, '<meta name="robots" content="noindex">\n')}
 ${bar(locale, t)}
 <main id="main"><div class="masthead"><h1>404</h1><p class="lede">${esc(t['site.notFound']!)}</p></div></main>
 ${footScript}
+<script src="https://glyphatlas.org/feedback-widget.js" data-site="moji" defer></script>
 </body>
 </html>
 `
